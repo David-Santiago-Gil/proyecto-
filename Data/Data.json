@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "nombre": "The Legend of Zelda",
+      "genero": "Aventura",
+      "anio": 2017,
+      "precio": 59.99,
+      "createdAt": "2025-12-02T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "nombre": "God of War",
+      "genero": "Acción",
+      "anio": 2018,
+      "precio": 49.99,
+      "createdAt": "2025-12-02T10:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "nombre": "Minecraft",
+      "genero": "Sandbox",
+      "anio": 2011,
+      "precio": 29.99,
+      "createdAt": "2025-12-02T10:00:00.000Z"
+    }
+  ]
+}
